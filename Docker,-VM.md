@@ -12,3 +12,9 @@
  - 하이퍼바이저 기법을 통해 하나의 HostOS에서 여러 개의 OS를 실행하는 형태
 
 ![1](https://user-images.githubusercontent.com/47180810/129511453-57831e5a-36dd-426d-a4fc-48adcccbcc36.png)
+
+
+***
+[ 사용 ]
+Dokcer : Web
+VM : WAS
