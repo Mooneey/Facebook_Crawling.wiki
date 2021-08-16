@@ -3,6 +3,7 @@
 * 메소드 자체들이 기능하는 것이 아닌 메소드를 키워드로 액션을 수행
 
 **2. Method 종류**
+![image](https://user-images.githubusercontent.com/87687917/129533034-27d114f7-016d-4982-8efd-2ccb2c5f803b.png)
 
 **3. HTTP GET vs POST**
 * 공통점
