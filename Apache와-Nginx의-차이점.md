@@ -16,4 +16,7 @@ Apache : Client에서 요청을 받으면 MPM (Multi Processing Module : 다중�
 Nginx : Event Driven 방식으로 프로세스를 fork하거나 쓰레드를 사용하는 아파치와는 달리   
  CPU와 관계없이 모든 IO들을 전부 Event Listener로 미루기 때문에 흐름이 끊기지 않고   
  응답이 빠르게 진행이 되어 1개의 프로세스로 더 빠른 작업이 가능하다.   
- 메모리적인 측면에서 Nginx가 System Resource를 적게 처리한다.
+ 메모리적인 측면에서 Nginx가 System Resource를 적게 처리한다.   
+
+
+저희 조는 웹 서버를 nginx로 구동하기로 정했습니다.   
