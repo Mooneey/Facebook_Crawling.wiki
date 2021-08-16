@@ -43,6 +43,8 @@ Web Server 기능들을 구조적으로 분리하여 처리하고자하는 목�
 ~~~
 Tomcat, JBoss, Jeus, Web Sphere 등
 ~~~
-> WEB서버와 WAS서버의 차이점(?)  
+### 3. WEB과 WAS의 차이점
 ![](https://user-images.githubusercontent.com/87687485/129512429-cfaeba15-a1f2-49e5-89a6-90ea9cd4d46b.png)
+~~~
+~~~
 
