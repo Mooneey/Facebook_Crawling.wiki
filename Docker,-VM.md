@@ -3,7 +3,7 @@
 ### 공통점
  - 리소스 분리 및 할당 이점
 
-#### Container(Docker)
+### Container(Docker)
  - 운영 체제 가상화
  - 하나의 HostOS 위에 Docker를 설치하고 그 위에 각각의 서비스(Application) 환경들을 설치/운영하는 형태
 
