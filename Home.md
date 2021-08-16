@@ -32,19 +32,15 @@ Container란 JSP, Servlet을 실행시킬 수 있는 소프트웨어를 말한�
 ~~~
 
 + WAS의 기능
+~~~
 WAS = Web Server + Web Container
-Web Server 기능들을 구조적으로 분리하여 처리하고자하는 목적으로 제시되었다.
-분산 트랜잭션, 보안, 메시징, 쓰레드 처리 등의 기능을 처리하는 분산 환경에서 사용된다.
-주로 DB 서버와 같이 수행된다.
-현재는 WAS가 가지고 있는 Web Server도 정적인 컨텐츠를 처리하는 데 있어서 성능상 큰 차이가 없다.
-WAS의 주요 기능
-프로그램 실행 환경과 DB 접속 기능 제공
-여러 개의 트랜잭션(논리적인 작업 단위) 관리 기능
-업무를 처리하는 비즈니스 로직 수행
-WAS의 예
-Ex) Tomcat, JBoss, Jeus, Web Sphere 등
-https://gmlwjd9405.github.io/2018/10/27/webserver-vs-was.html
-
+Web Server 기능들을 구조적으로 분리하여 처리하고자하는 목적으로 제시되었으며 분산 트랜잭션, 보안, 메시징, 쓰레드 처리 등의 기능을 처리하는 분산 환경에서 사용함
+프로그램 실행 환경과 DB 접속 기능 제공 및 여러 개의 트랜잭션(논리적인 작업 단위) 관리 기능, 업무를 처리하는 비즈니스 로직 수행
+~~~
++WAS의 예
+~~~
+Tomcat, JBoss, Jeus, Web Sphere 등
+~~~
 > WEB서버와 WAS서버의 차이점(?)  
 ![](file:///C:/Users/user/Desktop/webserver-vs-was1.png)
 
