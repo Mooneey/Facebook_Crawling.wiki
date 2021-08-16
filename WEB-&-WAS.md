@@ -46,5 +46,8 @@ Tomcat, JBoss, Jeus, Web Sphere 등
 ### 3. WEB과 WAS의 차이점
 ![](https://user-images.githubusercontent.com/87687485/129512429-cfaeba15-a1f2-49e5-89a6-90ea9cd4d46b.png)
 ~~~
+#동적 컨텐츠 처리를 수행 가능한가?
+WAS는 정적,동적 처리 둘다 가능하지만 정적처리를 WAS가 하게되면 부하가 많이 걸려서 좋지 않음
+
 ~~~
 
