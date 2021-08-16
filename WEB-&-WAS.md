@@ -1,4 +1,4 @@
-### Web-Server
+### 1. Web-Server
 
 + 개념 
 ~~~
@@ -21,7 +21,7 @@ HTTPS 지원
 ~~~
 Apache Server, Nginx, IIS(Windows 전용 Web 서버) 등
 ~~~
-### WAS(Web Application Server)
+### 2. WAS(Web Application Server)
 + 개념
 ~~~
 DB 조회나 다양한 로직 처리를 요구하는 동적인 컨텐츠를 제공하기 위해 만들어진 Application Server
