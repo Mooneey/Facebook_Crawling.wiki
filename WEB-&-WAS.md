@@ -1,4 +1,3 @@
-1. WEB서버와 WAS서버란?
 ### Web-Server
 
 + 개념 
