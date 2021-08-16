@@ -1,6 +1,3 @@
-Apache와 Nginx의 차이점
-* https://cntechsystems.tistory.com/24
-
 WEB & WAS
 * https://gmlwjd9405.github.io/2018/10/27/webserver-vs-was.html
 * https://victorydntmd.tistory.com/121
@@ -9,6 +6,9 @@ WEB & WAS
 Docker, VM
 * https://hoon93.tistory.com/41
 * https://medium.com/@darkrasid/docker%EC%99%80-vm-d95d60e56fdd
+
+Apache와 Nginx의 차이점
+* https://cntechsystems.tistory.com/24
 
 linux python 기본 실행 버전 설정 변경
 * https://mainia.tistory.com/5966 
