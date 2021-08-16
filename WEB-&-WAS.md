@@ -18,9 +18,10 @@ HTTPS 지원
 대용량 파일 지원
 대역폭 스로틀링
 ~~~
-
 + Web-Server의 예
-
+~~~
+Apache Server, Nginx, IIS(Windows 전용 Web 서버) 등
+~~~
 ### WAS(Web Application Server)
 + 개념
 ~~~
