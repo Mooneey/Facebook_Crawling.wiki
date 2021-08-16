@@ -13,3 +13,7 @@ Apache와 Nginx의 차이점
 linux python 기본 실행 버전 설정 변경
 * https://mainia.tistory.com/5966 
 * https://ghostweb.tistory.com/803
+
+HTTP Method와 GET POST 비교
+* https://github.com/JaeYeopHan/Interview_Question_for_Beginner/tree/master/Network#http%EC%9D%98-get%EA%B3%BC-post-%EB%B9%84%EA%B5%90 
+* https://github.com/jobhope/TechnicalNote/blob/master/web/HTTPMethod.md
