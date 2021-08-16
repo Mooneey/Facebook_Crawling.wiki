@@ -11,3 +11,6 @@
 
 4. python 기본 버전을 변경해야 하는 경우의 명령어
 * sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.8 1
+
+**5. 모듈2 프로젝트 WAS서버 : 버전 Ubuntu 20.04**
+* VM에서 우분투를 실행해서 python 3.8으로 버전을 구성하지 않아도 될 수 있도록 기본적으로 python 3.8이 구축되어 있는 Ubuntu 20.04로 환경을 구축하기로 했습니다.
