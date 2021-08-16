@@ -13,3 +13,5 @@
 * POST
 > Post 방식의 request는 HTTP Request Message의 Body 부분에 데이터가 담겨서 전송된다. GET 방식보다 크고 보안면에서 낫다.
 GET 방식은 단순히 가져와서 조회하는 용도, POST는 값이나 상태를 변경 또는 추가하기 위해 사용한다. 
+
+**4. 모듈2 프로젝트 구축 포트번호 : 80, HTTP 요청 Method : GET**
