@@ -1,5 +1,7 @@
 ### DevOps
 
+<img src="https://user-images.githubusercontent.com/87687485/129666469-28bebd87-8d43-419b-b2c6-60013d76a377.png"  width="900" height="400"/>
+
 1. 개념
 
 ~~~
