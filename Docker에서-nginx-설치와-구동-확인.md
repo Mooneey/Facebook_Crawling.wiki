@@ -24,6 +24,8 @@ nginx를 80포트를 사용하여 컨테이너에 올린 후 컨테이너가 구
 ### 9. 컨테이너 네트워크 확인
 ![image](https://user-images.githubusercontent.com/87687917/129682973-e9338106-0f62-41de-9607-c558b924e164.png)
 ![image](https://user-images.githubusercontent.com/87687917/129683060-c29c1c97-045e-4b14-b58a-a3ff9fbc6fcf.png)
+컨테이너 webserver가 bridge 네트워크에 연결되어 있음을 확인
 
 ### 10. 컨테이너 연결 네트워크 상세 정보 표시
 ![image](https://user-images.githubusercontent.com/87687917/129683255-b9c227e1-e611-4ed5-b014-0b88fadc6681.png)
+bridge 네트워크는 서브넷이 '172.17.0.0/16'이고 게이트웨이가 '172.17.0.1'이며, 네트워크 안에 컨테이너 'webserver(172.17.0.2/)'가 가동 중이라는 것을 확인
