@@ -21,7 +21,9 @@ HTTP Method & GET POST
 * https://github.com/jobhope/TechnicalNote/blob/master/web/HTTPMethod.md
 
 DevOps
-*
-*
-*
-*
+* https://newrelic.com/kr/devops/what-is-devops
+* https://simsimjae.medium.com/devops%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80-c50f4d86666b
+* https://www.netapp.com/ko/devops-solutions/what-is-devops/
+* https://cloudmt.co.kr/?p=3436
+* https://t3guild.com/2020/04/19/devops-%EB%8F%84%EC%9E%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%8F%84%EA%B5%AC-%EC%86%8C%EA%B0%9C/
+* DevOps의 개념과 기술의 이해 (강사님 자료)
