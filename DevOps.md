@@ -60,7 +60,7 @@
 - Sensu, Zabbix, Nagios, Bmon
 ~~~
 
-5.사례
+5. 사례
 
 ~~~
 • 지속적인 개발
