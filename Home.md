@@ -12,6 +12,12 @@
 
 ***
 
+## In conclusion
+
+- [Web-server & Was-server 구성](https://github.com/Mooneey/Facebook_Crawling/wiki/In-conclusion)
+
+***
+
 ## 참고 자료
 
 - [Web & WAS](https://github.com/Mooneey/Facebook_Crawling/wiki/WEB-&-WAS)
