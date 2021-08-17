@@ -11,5 +11,7 @@ nginx를 80포트를 사용하여 컨테이너에 올린 후 컨테이너가 구
 
 ### 5. ifconfig를 입력해 ip 주소 확인 
 ![5](https://user-images.githubusercontent.com/80608601/129666203-a8d170c5-8150-4dd3-b0de-8bd0c44fc0c7.png)
+
 ### 6. 웹 브라우저에 (http://확인한ip주소) 입력 후 nginx가 돌아가는 것을 확인
 ![6](https://user-images.githubusercontent.com/80608601/129666205-bd6b00cd-4406-4d52-a7e3-c8c7e91cbc1a.png)
+
