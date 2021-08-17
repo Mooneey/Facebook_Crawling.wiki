@@ -32,6 +32,8 @@
 
 - [Apache & Nginx](https://github.com/Mooneey/Facebook_Crawling/wiki/Apache-&-Nginx)
 
+- [NAT & NAPT](https://github.com/Mooneey/Facebook_Crawling/wiki/NAT-&-NAPT)
+
 - [GET? POST?](https://github.com/Mooneey/Facebook_Crawling/wiki/HTTP-Method%EC%99%80-GET-POST-%EB%B9%84%EA%B5%90)
 
 - [DevOps](https://github.com/Mooneey/Facebook_Crawling/wiki/DevOps)
