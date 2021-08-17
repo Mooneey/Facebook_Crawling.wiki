@@ -64,19 +64,25 @@
 #### 14. 디스크 설정도 기본 값으로
 ![13](https://user-images.githubusercontent.com/47180810/129654257-95c39209-3508-4595-b5d0-7adb720ee91c.PNG)
 <br/><br/>
+
 #### 15. 기본 값으로 하고 다음
 ![14](https://user-images.githubusercontent.com/47180810/129654346-a47d0ab8-ad44-4069-af43-b45036cc4860.PNG)
+<br/><br/>
 
 #### 16. 확인 창이 나오면 Continue
 ![15](https://user-images.githubusercontent.com/47180810/129654350-259a9c8a-185e-455b-b607-ef156dec3ca5.PNG)
+<br/><br/>
 
 #### 17. server 이름, 사용자 이름, 패스워드 입력
 ![16](https://user-images.githubusercontent.com/47180810/129654351-2f7081a8-1814-423b-bac2-2a9b4681f467.PNG)
+<br/><br/>
 
 #### 18. SSH 설치 체크하고 다음
 ![17](https://user-images.githubusercontent.com/47180810/129654355-304e5930-d3c9-44e3-8113-b4fc3f5d9f83.PNG)
+<br/><br/>
 
 #### 19. 아무것도 체크하지 않고 다음
 ![18](https://user-images.githubusercontent.com/47180810/129654357-2670576c-9e57-4791-b1c4-31539b307821.PNG)
+<br/><br/>
 
 #### 20. 설치가 진행된 후 Reboot Now 버튼이 생기면 선택해준다. (사진 X)
