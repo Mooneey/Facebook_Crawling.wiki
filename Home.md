@@ -20,6 +20,8 @@
 
 ## 참고 자료
 
+- [VScode에서 VM에 접속하는 방법](https://github.com/Mooneey/Facebook_Crawling/wiki/VScode%EC%97%90%EC%84%9C-VM-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
+
 - [Web & WAS](https://github.com/Mooneey/Facebook_Crawling/wiki/WEB-&-WAS)
 
 - [Docker, VM 비교](https://github.com/Mooneey/Facebook_Crawling/wiki/Docker,-VM)
