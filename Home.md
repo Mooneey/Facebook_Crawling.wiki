@@ -22,8 +22,6 @@
 
 - [Web-server & Was-server 구성](https://github.com/Mooneey/Facebook_Crawling/wiki/Web-server-&-Was-server-%EA%B5%AC%EC%84%B1)
 
-- [Docker에서 nginx 설치와 구동 확인](https://github.com/Mooneey/Facebook_Crawling/wiki/Docker%EC%97%90%EC%84%9C-nginx-%EC%84%A4%EC%B9%98%EC%99%80-%EA%B5%AC%EB%8F%99-%ED%99%95%EC%9D%B8)
-
 ***
 
 ## References
