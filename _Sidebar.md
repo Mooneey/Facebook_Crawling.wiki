@@ -19,7 +19,7 @@
 <li><a href="https://github.com/Mooneey/Facebook_Crawling/wiki/VScode%EC%97%90%EC%84%9C-VM-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0">VScode에서 VM에 접속하는 방법</a></li>
         </ul>
 <summery>
-📒In conclusion
+📘In conclusion
 </summery>
 	<ul>
 <li><a href="https://github.com/Mooneey/Facebook_Crawling/wiki/In-conclusion">Web-server & Was-server 구성</a></li>
