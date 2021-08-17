@@ -27,3 +27,6 @@ DevOps
 * https://cloudmt.co.kr/?p=3436
 * https://t3guild.com/2020/04/19/devops-%EB%8F%84%EC%9E%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%8F%84%EA%B5%AC-%EC%86%8C%EA%B0%9C/
 * DevOps의 개념과 기술의 이해 (강사님 자료)
+
+NAT와 NAPT
+https://5kyc1ad.tistory.com/254
