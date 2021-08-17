@@ -6,6 +6,8 @@ WEB & WAS
 Docker, VM
 * https://hoon93.tistory.com/41
 * https://medium.com/@darkrasid/docker%EC%99%80-vm-d95d60e56fdd
+* https://m.blog.naver.com/theswice/221772650876
+* < 완벽한 IT 인프라 구축을 위한 Docker> - Asa Shiho 지음
 
 Apache와 Nginx의 차이점
 * https://cntechsystems.tistory.com/24
