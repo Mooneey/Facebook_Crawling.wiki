@@ -1,4 +1,4 @@
-<h1>2️⃣module project </h1>
+<h1>🛠module project 2</h1>
       <summery>
 📕WEB (with Docker)
       </summery>
