@@ -24,7 +24,7 @@
 
 - [Web & WAS](https://github.com/Mooneey/Facebook_Crawling/wiki/WEB-&-WAS)
 
-- [Docker, VM 비교](https://github.com/Mooneey/Facebook_Crawling/wiki/Docker,-VM)
+- [Docker & VM 비교](https://github.com/Mooneey/Facebook_Crawling/wiki/Docker-&-VM)
 
 - [GET? POST?](https://github.com/Mooneey/Facebook_Crawling/wiki/HTTP-Method%EC%99%80-GET-POST-%EB%B9%84%EA%B5%90)
 
