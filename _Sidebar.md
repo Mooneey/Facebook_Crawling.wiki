@@ -20,8 +20,21 @@
 	<ul>
 <li><a href="https://github.com/Mooneey/Facebook_Crawling/wiki/In-conclusion">Web-server & Was-server 구성</a></li>
         </ul>
-
-
+<summery>
+📚References
+</summery>
+	<ul>
+<li><a href="https://github.com/Mooneey/Facebook_Crawling/wiki/WEB-&-WAS">Web & WAS</a></li>
+       </ul>
+	<ul>
+<li><a href="https://github.com/Mooneey/Facebook_Crawling/wiki/Docker-&-VM">Docker & VM</a></li>
+       </ul>
+	<ul>
+<li><a href="https://github.com/Mooneey/Facebook_Crawling/wiki/HTTP-Method%EC%99%80-GET-POST-%EB%B9%84%EA%B5%90">GET? POST?</a></li>
+       </ul>
+        <ul>
+<li><a href="https://github.com/Mooneey/Facebook_Crawling/wiki/Wiki-Reference-Link">Wiki Reference Link</a></li>
+       </ul>
 </details>
 
 <h1>🔗DevOps</h1>
