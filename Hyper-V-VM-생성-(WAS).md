@@ -48,6 +48,7 @@
 - Gateway : WSL 네트워크 IP주소와 동일하게 입력 (Gateway 주소)
 - Name servers : KT 도메인 주소 입력 (168.126.63.1, 168.126.63.2)
 - Search domains : 공백
+<br/>
 
 - WSL 네트워크 IPv4 정보
 ![WSL-IP](https://user-images.githubusercontent.com/47180810/129654321-2e90cf60-ecaf-4198-aaeb-1e6d96ac4c9a.jpg)
