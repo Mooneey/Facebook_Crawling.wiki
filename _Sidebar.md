@@ -9,7 +9,10 @@
 <summery>
 📗WAS (with Hyper-V)
 </summery>
-	<ul>
+        <ul>
+<li><a href="https://github.com/Mooneey/Facebook_Crawling/wiki/Hyper-V-VM-%EC%83%9D%EC%84%B1-(WAS)">Hyper V VM 생성 (WAS)</a></li>
+	</ul>
+        <ul>
 <li><a href="https://github.com/Mooneey/Facebook_Crawling/wiki/VScode%EC%97%90%EC%84%9C-VM-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0">VScode에서 VM 접속하기</a></li>
         </ul>
 	<ul>
