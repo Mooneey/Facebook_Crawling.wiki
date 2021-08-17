@@ -19,3 +19,9 @@ linux python 기본 실행 버전 설정 변경
 HTTP Method & GET POST
 * https://github.com/JaeYeopHan/Interview_Question_for_Beginner/tree/master/Network#http%EC%9D%98-get%EA%B3%BC-post-%EB%B9%84%EA%B5%90 
 * https://github.com/jobhope/TechnicalNote/blob/master/web/HTTPMethod.md
+
+DevOps
+*
+*
+*
+*
