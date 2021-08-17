@@ -28,6 +28,6 @@
 
 - [GET? POST?](https://github.com/Mooneey/Facebook_Crawling/wiki/HTTP-Method%EC%99%80-GET-POST-%EB%B9%84%EA%B5%90)
 
-- [LINK](https://github.com/Mooneey/Facebook_Crawling/wiki/%EB%AA%A8%EB%93%882-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Wiki-Reference)
+- [LINK](https://github.com/Mooneey/Facebook_Crawling/wiki/Wiki-Reference-Link)
 ***
 
