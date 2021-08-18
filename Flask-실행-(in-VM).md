@@ -45,7 +45,7 @@
 > 이 때 포트 번호를 5000번으로 변경 하였다. 포트를 안 바꾸면 Permission Denied 에러가 뜬다.
 <br/>
 
-> `python3 flask01.py` 파이썬 파일 실행
+> `python3 flask01.py` 파이썬 파일 실행 (IP주소 = VM의 IP주소와 동일)
 
 ![image](https://user-images.githubusercontent.com/47180810/129841128-290c7bf7-29fd-47df-839b-c5c3091feddd.png)
 <br/><br/>
