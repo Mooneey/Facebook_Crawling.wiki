@@ -10,7 +10,7 @@
 
 ## WAS (with Hyper-V)
 
-- [Hyper V VM 생성 (WAS)](https://github.com/Mooneey/Facebook_Crawling/wiki/Hyper-V-VM-%EC%83%9D%EC%84%B1-(WAS))
+- [VM 생성 (WAS)](https://github.com/Mooneey/Facebook_Crawling/wiki/Hyper-V-VM-%EC%83%9D%EC%84%B1-(WAS))
 
 - [Python 3.8](https://github.com/Mooneey/Facebook_Crawling/wiki/linux-python-%EA%B8%B0%EB%B3%B8-%EC%8B%A4%ED%96%89-%EB%B2%84%EC%A0%84-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD(Ubuntu-18.04-%EA%B8%B0%EC%A4%80))
 
