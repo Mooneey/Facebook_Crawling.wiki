@@ -4,7 +4,8 @@
  - 1. 보안 : Proxy Server에서 In/Out bound 패킷에 대한 보안 정책(Content filtering 등)을 적용   
  - 2. 성능 : Proxy Server는 내부에 Cache를 유지하며 이미 한번 통신한 외부 서버의 이미지, 파일, 그 외 정보들을 저장할 수 있다. 내부 사용자가 원격 서버에 접속 시, cache에 데이터가 있으면 물리적으로 먼 곳까지 갈 필요 없이 Proxy 서버가 데이터를 제공하여 빠른 통신을 지원
 
-https://miro.medium.com/max/700/1*cWdm8XxHKQ8L2zwIW4dewg.png
+![7](https://user-images.githubusercontent.com/80608601/129821741-934ba8cd-e454-4e6e-82aa-756a94e4b792.png)
+
 
 ### 2.역방향 Proxy (Reverse Proxy)
  - 외부에서 내부 서버가 제공하는 서비스 접근 시, Proxy 서버를 먼저 거쳐서 내부 서버로 들어오는 방식
@@ -12,4 +13,4 @@ https://miro.medium.com/max/700/1*cWdm8XxHKQ8L2zwIW4dewg.png
  - 1. 보안 : 외부 사용자는 실제 내부망에 있는 서버의 존재를 모른다. 모든 접속은 Reverse Proxy 서버에게 들어오며, Reverse Proxy는 요청에 맵핑되는 내부 서버의 정보를 알고 요청을 넘겨준다. 따라서 내부 서버의 정보를 외부로부터 숨길 수 있음
  - 2. 로드밸런싱 : Proxy 서버가 내부 서버의 정보를 알고 있으므로 로드밸런싱을 통해 부하 여부에 따라 요청을 분배 가능
 
-https://miro.medium.com/max/700/1*p5mvU9skeMtt54mTukfFhg.png
+![8](https://user-images.githubusercontent.com/80608601/129821743-91db9b27-8684-41b6-b1ce-e0429c10bad9.png)
