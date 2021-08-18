@@ -16,6 +16,8 @@
 
 - [VScode에서 VM에 접속하는 방법](https://github.com/Mooneey/Facebook_Crawling/wiki/VScode%EC%97%90%EC%84%9C-VM-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
 
+- [Flask 실행](https://github.com/Mooneey/Facebook_Crawling/wiki/Flask-%EC%8B%A4%ED%96%89-(in-VM))
+
 ***
 
 ## In conclusion
