@@ -2,9 +2,9 @@
 
 ## WEB (with Docker)
 
-
-
 - [Docker에서 nginx 설치와 구동 확인](https://github.com/Mooneey/Facebook_Crawling/wiki/Docker%EC%97%90%EC%84%9C-nginx-%EC%84%A4%EC%B9%98%EC%99%80-%EA%B5%AC%EB%8F%99-%ED%99%95%EC%9D%B8)
+
+- [Nginx 프록시](https://github.com/Mooneey/Facebook_Crawling/wiki/Nginx-%ED%94%84%EB%A1%9D%EC%8B%9C,-%EB%A6%AC%EB%B2%84%EC%8A%A4-%ED%94%84%EB%A1%9D%EC%8B%9C)
 
 ***
 
