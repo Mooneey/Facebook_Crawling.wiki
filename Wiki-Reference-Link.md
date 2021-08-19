@@ -11,6 +11,7 @@ Docker & VM
 
 Apache & Nginx
 * https://cntechsystems.tistory.com/24
+* https://soyoung-new-challenge.tistory.com/118
 
 linux python 기본 실행 버전 설정 변경
 * https://mainia.tistory.com/5966 
@@ -30,3 +31,7 @@ DevOps
 
 NAT와 NAPT
 * https://5kyc1ad.tistory.com/254
+
+VM(Hyper-V)과 WSL 인스턴스의 통신 방법
+* https://www.sysnet.pe.kr/2/0/12347
+* https://www.sysnet.pe.kr/2/0/12494
