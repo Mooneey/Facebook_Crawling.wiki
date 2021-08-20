@@ -33,3 +33,19 @@ VM : WAS
 ![image](https://user-images.githubusercontent.com/87687917/129667607-77aab8ba-9bfd-459c-8bb2-410622974067.png)
 - Docker에서 컨테이너 시작 시에 컨테이너 안에서 사용하고 있는 포트를 가상 브리지인 docker0에 대해 개방합니다.
 - 그림의 경우는 안의 웹 서버가 사용하는 80번 포트를 호스트 OS의 8080번 포트로 전송하도록 설정합니다.
+
+
+## Hyper-V 네트워크 구성
+- Hyper-V 네트워크는 가상 스위치(Virtual Switch)와 가상 네트워크 어댑터(Virtual Networking Adapter)로 이루어집니다.
+- 가상 스위치는 Host의 물리 NIC와 Guest의 VNIC를 연결해주는 다리 역할을 합니다.
+- 가상 네트워크 어댑터는 VNIC(Virtual NIC)라고도 불립니다.
+![image](https://user-images.githubusercontent.com/87687917/130163017-954fb202-a59e-42a6-bd6f-2a6374628483.png)
+
+### Hyper-V 가상 스위치(Virtual Switch)
+- External(외부) : Host의 실제 물리 NIC 및 물리 네트워크에 연결되어 외부 통신이 가능합니다.
+- Internal(내부) : 같은 Host내에 존재하는 VM들간 연결 및 Host 내 Management OS와 연결을 제공합니다.
+- Private : 같은 Host 내에 존재하는 VM들간 연결만 제공합니다.
+
+### Hyper-V 가상 네트워크 어댑터(Virtual Network Adapter = vNIC)
+- Hyper-V 전용 네트워크 어댑터 : Hyper-V 전용으로 설계된 어댑터로, generation 1, 2 VM에서 모두 사용 가능합니다. 
+- Legacy 네트워크 어댑터 : Intel 21140 기반 PCI 패스트 이더넷 어댑터를 에뮬레이트 한 어댑터로, generation 1 VM에서만 사용 가능합니다.
