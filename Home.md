@@ -24,6 +24,8 @@
 
 - [Web-server & Was-server 구성](https://github.com/Mooneey/Facebook_Crawling/wiki/Web-server-&-Was-server-%EA%B5%AC%EC%84%B1)
 
+- [향후 프로젝트 진행방향 논의] (https://github.com/Mooneey/Facebook_Crawling/wiki/%ED%96%A5%ED%9B%84-%EB%AA%A8%EB%93%882-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89-%EB%B0%A9%ED%96%A5%EC%97%90-%EA%B4%80%ED%95%9C-%EB%85%BC%EC%9D%98)
+
 ***
 
 ## References
